@@ -1,0 +1,214 @@
+/* GENERAL & RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f8f8; /* A very light background */
+}
+
+/* --- HERO SECTION STYLES (New Dark Design) --- */
+
+.header {
+    width: 100%;
+    background-color: transparent; 
+    padding: 15px 50px;
+    position: absolute; /* Position over the hero section */
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end; /* Align links to the right */
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    margin-left: 30px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s, color 0.3s;
+}
+
+.navbar ul li a.active,
+.navbar ul li a:hover {
+    border-bottom: 2px solid #00c6ff; 
+    color: #00c6ff;
+}
+
+.hero-section {
+    min-height: 80vh; /* Make it tall enough to feel like a banner */
+    display: flex;
+    align-items: center; /* Center content vertically */
+    padding-left: 100px;
+    position: relative;
+    color: #fff;
+    
+    /* BACKGROUND IMAGE STYLING */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('pic0.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Optional: adds a nice parallax effect */
+}
+
+.name-part {
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: -15px;
+    color: #aaa;
+}
+
+.main-name {
+    font-size: 90px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 300;
+    letter-spacing: 5px;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+/* CTA Buttons */
+.cta-buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: #00c6ff; 
+    border: 2px solid #00c6ff;
+    color: #0b0c0f;
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    color: #00c6ff;
+}
+
+/* --- INTERN PROFILE CARD STYLES (Original Design) --- */
+
+.container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 20px;
+    background: #f8f8f8;
+}
+
+.box {
+    width: 250px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 20px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(79, 70, 229, 0.3); /* Purple shadow on hover */
+}
+
+.box img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #4f46e5; /* HUSSMANN purple border */
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.box h3 {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #333;
+    /* Removed the border-bottom to clean up the look */
+}
+
+/* Responsive adjustments for mobile */
+@media screen and (max-width: 768px) {
+    .hero-section {
+        padding-left: 20px;
+        text-align: center;
+        min-height: 60vh;
+    }
+    .content {
+        max-width: 100%;
+    }
+    .main-name {
+        font-size: 60px;
+    }
+    .name-part {
+        font-size: 30px;
+    }
+    .title {
+        font-size: 18px;
+    }
+    .navbar ul {
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* --- FOOTER STYLES --- */
+.footer {
+    background-color: #0b0c0f; /* Very dark background to match the hero */
+    color: #aaa;
+    padding: 40px 50px 20px;
+    border-top: 1px solid #1a1a1a;
+    font-size: 14px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+.footer-logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #00c6ff; 
+    text-align: center;/* Use accent color for logo */
+}
+
+
+
+
+
+
+
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 10px;
+    color: #666;
+}
